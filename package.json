@@ -1,0 +1,43 @@
+{
+  "name": "electoral-voting-power",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "process:spending": "node scripts/processFECSpending.js",
+    "build:data": "tsx scripts/buildStateMetrics.ts",
+    "dev": "npm run build:data && vite",
+    "build": "npm run build:data && tsc --noEmit -p tsconfig.app.json && tsc --noEmit -p tsconfig.node.json && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@floating-ui/react": "^0.27.16",
+    "d3-array": "^3.2.4",
+    "d3-geo": "^3.1.1",
+    "d3-scale": "^4.0.2",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "topojson-client": "^3.1.0",
+    "us-atlas": "^3.0.1",
+    "zustand": "^4.5.5"
+  },
+  "devDependencies": {
+    "@types/d3-array": "^3.2.1",
+    "@types/d3-geo": "^3.1.0",
+    "@types/d3-scale": "^4.0.9",
+    "@types/geojson": "^7946.0.14",
+    "@types/node": "^22.13.10",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@types/topojson-client": "^3.1.4",
+    "@vitejs/plugin-react": "^4.3.1",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.45",
+    "tailwindcss": "^3.4.10",
+    "tsx": "^4.19.2",
+    "typescript": "^5.5.4",
+    "vite": "^5.4.2",
+    "vitest": "^2.0.5"
+  }
+}

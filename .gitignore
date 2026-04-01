@@ -1,0 +1,13 @@
+node_modules/
+dist/
+coverage/
+.DS_Store
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
+tailwind.config.js
+tailwind.config.d.ts
+data/fec/cm24.*
+data/fec/oppexp24.*
+data/fec/cm24_extracted/
+data/fec/oppexp24_extracted/
