@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { DataMethodologyModal } from './components/DataMethodologyModal';
 import { Map } from './components/Map';
 import { MetricToggle } from './components/MetricToggle';
@@ -230,6 +231,7 @@ export default function App() {
         onClose={() => setMethodologyOpen(false)}
         state={selectedState}
       />
+      <Analytics />
     </div>
   );
 }
